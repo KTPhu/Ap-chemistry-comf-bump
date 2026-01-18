@@ -1,0 +1,165 @@
+.container{
+    display:flex;
+    background-color:black;
+    width:500px;
+    height:750px;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+}
+
+.wow{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    gap:20px;
+    
+}
+
+#button{
+    padding:10px 20px;
+    font-size:16px;
+    cursor:pointer;
+    background-color:rgb(237, 149, 82);
+    color:white;
+}
+
+.atom{
+    display:flex;
+    position:relative;
+    top:250%;
+    width:100px;
+    height:100px;
+    background-color:rgb(166, 203, 245);
+    border-radius:50%;
+}
+
+.second-row{
+    display:flex;
+}
+
+.first-row{
+    display:flex;
+}
+
+.atom1-moved{
+    animation-name: moveAtom1;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+
+}
+@keyframes moveAtom1 {
+    0% { transform: translateY(0); }
+    50% { transform: translateX(25px) translateY(-200px); }
+    75% { transform: translateX(60px) translateY(-275px);}
+    100% { transform: translateX(150px) translateY(-340px); }
+}
+
+.atom2-moved{
+    animation-name: moveAtom2;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+
+}
+@keyframes moveAtom2 {
+    0% { transform: translateY(0); }
+    25% { transform: translateX(-50px) translateY(-80px); }
+    35% { transform: translateX(-100px) translateY(-150px); }
+    50% { transform: translateX(-150px) translateY(-225px);}
+    75% { transform: translateX(-80px) translateY(-350px); }
+    85% { transform: translateX(-20px) translateY(-440px); }
+    100% { transform: translateX(0px) translateY(-500px); }
+}
+
+.atom3-moved{
+    animation-name: moveAtom3;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+
+}
+@keyframes moveAtom3 {
+    0% { transform: translateY(0); }
+    50% { transform: translateX(100px) translateY(-100px); }
+    75% { transform: translateX(150px) translateY(-225px);}
+    90% { transform: translateX(130px) translateY(-300px); }
+    100% { transform: translateX(100px) translateY(-450px); }
+}
+
+.atom4-moved{
+    animation-name: moveAtom4;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+
+}
+@keyframes moveAtom4 {
+    0% { transform: translateY(0); }
+    25% { transform: translateX(-50px) translateY(-100px); }
+    50% { transform: translateX(-125px) translateY(-200px); }
+    75% { transform: translateX(-200px) translateY(-275px);}
+    90% { transform: translateX(-250px) translateY(-350px); }
+    100% { transform: translateX(-300px) translateY(-450px); }
+}
+
+.atom5-moved{
+    animation-name: moveAtom5;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+
+}
+@keyframes moveAtom5 {
+    0% { transform: translateY(0); }
+    50% { transform: translateX(0px) translateY(-150px); }
+    75% { transform: translateX(20px) translateY(-250px);}
+    100% { transform: translateX(80px) translateY(-300px);}
+}
+
+.atom6-moved{
+    animation-name: moveAtom6;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+
+}
+@keyframes moveAtom6 {
+    0% { transform: translateY(0); }
+    25% { transform: translateX(25px) translateY(-100px); }
+    50% { transform: translateX(75px) translateY(-200px); }
+    75% { transform: translateX(125px) translateY(-300px);}
+    100% { transform: translateX(175px) translateY(-400px); }
+}
+
+.atom7-moved{
+    animation-name: moveAtom7;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+
+}
+@keyframes moveAtom7 {
+    0% { transform: translateY(0); }
+    25% { transform: translateX(50px) translateY(-100px); }
+    50% { transform: translateX(100px) translateY(-120px); }
+    75% { transform: translateX(145px) translateY(-220px);}
+    100% { transform: translateX(120px) translateY(-275px); }
+}
+
+.atom8-moved{
+    animation-name: moveAtom8;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+
+}
+@keyframes moveAtom8 {
+    0% { transform: translateY(0); }
+    25% { transform: translateX(-25px) translateY(-50px); }
+    50% { transform: translateX(-50px) translateY(-100px); }
+    75% { transform: translateX(-75px) translateY(-155px);}
+    100% { transform: translateX(-100px) translateY(-250px); }
+}
